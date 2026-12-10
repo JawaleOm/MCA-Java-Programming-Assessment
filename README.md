@@ -109,6 +109,10 @@ MCA-Java-Programming-Assessment/
   - [`P12_Satellite/Sun/Stars.java`](P12_Satellite/Sun/Stars.java) — Defines `Sun.Stars`.
   - [`P12_Satellite/P12_Satellite.java`](P12_Satellite/P12_Satellite.java) — Imports `Sun.*` and invokes `Stars` and `Planet`.
 
+## Online Shopping Cart System
+
+- [Online Shopping Cart System](./OnlineShoppingCart/) — A complete Core Java and web-based e-commerce application demonstrating Java OOP principles, shopping cart management, percentage and flat discount strategies, simulated Card/UPI/Cash payment processing, 18% GST order processing, and a responsive web interface powered by Java's HTTP Server API.
+
 ## How to Run the Programs
 
 1. **Install JDK:** Ensure Java Development Kit (JDK 8 or higher) is installed and `javac` / `java` are available in your `PATH`.
